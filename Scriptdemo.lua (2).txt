@@ -1,0 +1,151 @@
+local Window = MakeWindow({
+    Hub = {
+        Title = "TBoy Roblox",
+        Animation = "Youtube: TBoy Roblox"
+    },
+    Key = {
+        KeySystem = false,
+        Title = "Key System",
+        Description = "",
+        KeyLink = "",
+        Keys = {"1234"},
+        Notifi = {
+            Notifications = true,
+            CorrectKey = "Running the Script...",
+            Incorrectkey = "The key is incorrect",
+            CopyKeyLink = "Copied to Clipboard"
+        }
+    }
+})
+
+-- Tùy chỉnh nút thu nhỏ giống phong cách Bana Hub (Nền đen, viền đỏ Neon)
+MinimizeButton({
+    Image = "rbxassetid://83190276951914", -- Đảm bảo ID ảnh đúng định dạng rbxassetid
+    Size = {50, 50},
+    Color = Color3.fromRGB(0, 0, 0), -- Nền đen tuyền
+    Corner = true,
+    Stroke = true, -- Bật viền để giống Bana Hub
+    StrokeColor = Color3.fromRGB(255, 0, 0) -- Viền đỏ rực
+})
+
+----- Tab
+     local Tab1o = MakeTab({Name = "Script Farm"})
+     local Tab2o = MakeTab({Name = "Script kaitun"})
+     local Tab3o = MakeTab({Name = "Script hopsv"})
+     local Tab4o = MakeTab({Name = "script pvp"})
+     
+------- BUTTON
+    
+    AddButton(Tab1o, {
+     Name = "Gravity",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
+  end
+  })
+  
+      AddButton(Tab1o, {
+     Name = "mingaminh_hup",
+    Callback = function()
+	  getgenv().Team = "Marines" loadstring(game:HttpGet("https://github.com/LuaCrack/Min/raw/refs/heads/main/MinVnV5"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "coka_hup",
+    Callback = function()
+	  loadstring(game:HttpGet"https://raw.githubusercontent.com/UserDevEthical/Loadstring/main/CokkaHub.lua")()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "W_zuare",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/Dex-Bear/Vxezehub/refs/heads/main/BF-Main.lua"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "blue_hup",
+    Callback = function()
+	  loadstring(game:HttpGet( "https://raw.githubusercontent.com /Dev-BlueX/BlueX-Hub/refs /heads/main/Main.lua"))()
+  end
+  })
+  
+  AddButton(Tab2o, {
+     Name = "kaitun",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/Uranus9103/apexhubpro/refs/heads/main/Apexhubfarmv1.lua"))() 
+  end
+  })
+  
+  AddButton(Tab3o, {
+     Name = "hopsv",
+    Callback = function()
+	  loadstring(game:HttpGet("https://rise-evo.xyz/apiv3/ServerFinder.lua"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "dinhkhoi",
+    Callback = function()
+	  getgenv().Version = "V4"
+getgenv().Team = "Marines"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/TlDinhKhoi/Xeter/refs/heads/main/Main.lua"))()
+  end
+  })
+  
+    AddButton(Tab1o, {
+     Name = "Trẩuv8",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/traurobloxdeptrai/traukhoaito/refs/heads/main/traurobloxv8.lua"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "iambot",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/onion132005-bit/esponion.lua/refs/heads/main/onion13v4.lua"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "hoho_hupggetkey",
+    Callback = function()
+	  loadsting(game:HttpGet("https://raw.githubusercontent.com/acsu123/HOHO_H/main/Loading_UI"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "omgred_hupgetkey",
+    Callback = function()
+	  loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/20f318386e3fbf069ee3fa797cfc9f34.lua"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "zischuoieng",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/Zis/refs/heads/main/ZisChuoiEng"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "bacon_hup",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/vinh129150/hack/refs/heads/main/Bloxfruits.lua"))()
+  end
+  })
+  
+  AddButton(Tab1o, {
+     Name = "quantum_hup",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+  end
+  })
+  
+  AddButton(Tab4o, {
+     Name = "pvp",
+    Callback = function()
+	  loadstring(game:HttpGet("https://raw.githubusercontent.com/ParadozCode/CentuDox-Hub-Paradoz-Hub/refs/heads/main/CentudoxLoader.xyz", true))()
+  end
+  })
